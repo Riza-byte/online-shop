@@ -1,0 +1,129 @@
+
+.contact-section {
+  background: radial-gradient(circle at center, #1e1b4b 0%, #020617 100%);
+  min-height: 50vh;
+  display: flex;
+  align-items: center;
+  padding: 50px 0;
+  overflow: hidden;
+}
+
+.anime-card {
+  background: rgba(15, 23, 42, 0.8) !important;
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  border-radius: 30px !important;
+  border: 2px solid #6366f1 !important;
+  box-shadow: 0 0 20px rgba(99, 102, 241, 0.3);
+}
+
+.neon-text {
+  color: #fff;
+  text-shadow: 0 0 10px #6366f1, 0 0 20px #6366f1;
+  letter-spacing: 2px;
+}
+
+.anime-input .MuiOutlinedInput-root {
+  color: white;
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.anime-input .MuiOutlinedInput-notchedOutline {
+  border-color: rgba(99, 102, 241, 0.5);
+}
+
+.anime-input:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #00ffff !important;
+}
+
+.send-btn {
+  background: linear-gradient(45deg, #6366f1, #a855f7) !important;
+  height: 55px;
+  border-radius: 15px !important;
+  font-weight: bold !important;
+  transition: 0.3s !important;
+}
+
+.send-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.6);
+}
+ 
+.floating-anime {
+  width: 100%;
+  max-width: 450px;
+  filter: drop-shadow(0 0 20px #6366f1);
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.info-box {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 20px;
+  border-left: 5px solid #ff00ff;
+  display: inline-block;
+  margin-top: -50px;
+  position: relative;
+  z-index: 5;
+}
+
+.social-icon:hover {
+  color: #00ffff;
+  transform: rotate(15deg); 
+ } 
+/* Rasm va ma'lumotlarni o'z ichiga olgan konteyner */
+.character-container {
+  display: flex;
+  flex-direction: column; /* Mobil qurilmalarda ustun shaklida */
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Anime rasmini kichraytirish va cheklash */
+.floating-anime {
+  width: 50%;
+  max-width: 20vh; /* RASM HAJMINI SHU YERDAN BOSHQARASIZ (kichraytirish uchun 250px qiling) */
+  height: auto;
+  filter: drop-shadow(0 0 20px #6366f1);
+  animation: float 4s ease-in-out infinite;
+  display: flex;
+}
+
+/* Kontakt ma'lumotlari qutisi */
+.info-box {
+  background: rgba(15, 23, 42, 0.9);
+  padding: 25px;
+  border-radius: 20px;
+  border-left: 5px solid #ff00ff;
+  border-right: 2px solid #00ffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  width: fit-content;
+  min-width: 250px;
+  backdrop-filter: blur(5px);
+}
+
+/* Desktop (Katta ekran) uchun rasm va ma'lumotni yonma-yon qilish */
+@media (min-width: 960px) {
+  .character-container {
+    flex-direction: row; /* Katta ekranda yonma-yon bo'ladi */
+    align-items: flex-end; /* Rasm va matnni pastki qismdan tenglaydi */
+    text-align: left;
+  }
+
+  .info-box {
+    margin-top: 0;
+    margin-left: -40px; /* Rasm ustiga biroz o'tishi uchun (Cyberpunk style) */
+    z-index: 10;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}

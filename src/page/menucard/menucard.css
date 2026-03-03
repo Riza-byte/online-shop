@@ -1,0 +1,30 @@
+.cyber-search .MuiOutlinedInput-root {
+  background: rgba(15, 23, 42, 0.8) !important;
+  color: white !important;
+  border-radius: 15px !important;
+}
+
+.cyber-search .MuiOutlinedInput-notchedOutline {
+  border-color: rgba(99, 102, 241, 0.5) !important;
+}
+
+.cyber-search .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #00ffff !important;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+.cyber-filter {
+  background: rgba(15, 23, 42, 0.8) !important;
+  border-radius: 15px !important;
+}
+
+.cyber-filter .MuiInputLabel-root {
+  color: #6366f1 !important;
+}
+
+/* Neon sarlavha */
+.neon-text {
+  color: #fff;
+  text-shadow: 0 0 10px #6366f1, 0 0 20px #a855f7;
+  letter-spacing: 3px;
+}

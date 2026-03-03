@@ -1,0 +1,68 @@
+.about-page {
+  position: relative;
+  background-color: #020617;
+  color: white;
+  min-height: 100vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+/* Hacker Side Background */
+.hacker-side {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  background-image: linear-gradient(to right, rgba(2, 6, 23, 0.8), rgba(2, 6, 23, 0.95)), 
+                    url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1000'); /* Hacker / Matrix rasm */
+  background-size: cover;
+  opacity: 0.3;
+  z-index: 1;
+}
+
+/* Gamer Side Background */
+.gamer-side {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  background-image: linear-gradient(to left, rgba(2, 6, 23, 0.8), rgba(2, 6, 23, 0.95)), 
+                    url('https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=1000'); /* Gamer rasm */
+  background-size: cover;
+  opacity: 0.3;
+  z-index: 1;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.glitch-text {
+  text-shadow: 2px 2px #ff00ff, -2px -2px #00ffff;
+  animation: glitch 2s infinite;
+}
+
+
+
+.xiro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@keyframes glitch {
+  0% { transform: translate(0) }
+  20% { transform: translate(-2px, 2px) }
+  40% { transform: translate(-2px, -2px) }
+  60% { transform: translate(2px, 2px) }
+  80% { transform: translate(2px, -2px) }
+  100% { transform: translate(0) }
+}

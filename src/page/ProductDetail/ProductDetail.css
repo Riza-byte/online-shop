@@ -1,0 +1,88 @@
+.detail-wrapper {
+  background: radial-gradient(circle at top right, #0b1120, #020617); /* Fon rangini biroz to'qroq qildik */
+  min-height: 100vh;
+  padding: 40px 0; /* Paddingni 100px dan 40px ga tushirdik, bo'shliq kamayadi */
+  color: white;
+}
+
+.detail-img-card {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 15px; /* Padding kamaytirildi */
+  border-radius: 20px; /* Radius biroz ixchamlashtirildi */
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Asosiy rasm uchun yangi konteyner stili */
+.main-img-container {
+  width: 100%;
+  height: 320px; /* Rasm balandligini qat'iy chegaraladik */
+  background: white;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.main-img-container img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain; /* Rasm buzilmasdan sig'adi */
+  transition: 0.3s;
+}
+
+.thumb-img {
+  width: 60px; /* 80px dan 60px ga tushirdik */
+  height: 60px;
+  object-fit: contain; /* Rasm qirqilib ketmasligi uchun contain */
+  background: white;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid transparent;
+  transition: 0.3s;
+  padding: 2px;
+}
+
+.thumb-img:hover, .thumb-img.active {
+  border-color: #6366f1;
+  transform: scale(1.05);
+}
+
+.detail-title {
+  font-size: 2rem !important; /* Shriftni haddan tashqari kattalikdan qutqardik */
+  font-weight: 800 !important;
+  line-height: 1.2;
+  margin-bottom: 15px !important;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.detail-add-btn {
+  background: linear-gradient(45deg, #6366f1, #a855f7) !important;
+  padding: 12px !important; /* 15px dan 12px ga tushirdik */
+  border-radius: 12px !important;
+  font-weight: 700 !important;
+  font-size: 1rem !important;
+  margin-top: 20px;
+  box-shadow: 0 8px 15px rgba(99, 102, 241, 0.3) !important;
+  transition: 0.3s !important;
+}
+
+.detail-add-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 20px rgba(99, 102, 241, 0.5) !important;
+}
+
+/* Kichik ekranlar uchun moslashuv */
+@media (max-width: 600px) {
+  .main-img-container {
+    height: 250px;
+  }
+  .detail-title {
+    font-size: 1.6rem !important;
+  }
+}
